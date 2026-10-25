@@ -1,0 +1,14 @@
+{
+  "spec": 1,
+  "mod": "arendeth_hydromancy",
+  "requires": ["on_damaged"],
+  "triggers": [
+    {
+      "id": "fluid_body_deflect",
+      "on": { "damaged": true },
+      "chance": 0.05,
+      "do": { "cast": { "spell": "arendeth_hydromancy_deflect_pulse" } },
+      "note": "Fluid Body's real rule: being hit has a 5% chance to cast Deflect Pulse. The engine has no on-damaged hook (trigger_ability_on_turn does not exist in the exe), so this is evaluator-owned and inert until the extender provides the event. passives.json carries an interim native on_attack_cast row; remove that row when on_damaged goes live so the two do not both fire."
+    }
+  ]
+}

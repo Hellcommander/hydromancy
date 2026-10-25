@@ -51,12 +51,12 @@
 		"image": 0,
 		"effects": [
 			{
-				"effect": "trigger_ability_on_turn",
+				"effect": "on_attack_cast",
 				"value": "arendeth_hydromancy_deflect_pulse",
 				"secondary_value": 0.05
 			}
 		],
-		"description": "Each turn there is a 5% chance to cast Deflect Pulse."
+		"description": "Being hit has a 5% chance to cast Deflect Pulse. (Interim: until the extender's on-damaged event exists, the chance is rolled on your own attacks instead; see extender/effects.json.)"
 	},
 	{
 		"id": "arendeth_hydromancy_pressurized_core",
