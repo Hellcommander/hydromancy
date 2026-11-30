@@ -10,6 +10,8 @@
 	"tier": 3,
 	"type": "military",
 	"allow_player": true,
+	"min_area": 30,
+	"group": "military",
 	"occupation": "arendeth_hydromancy_Hydrostatic_Adept",
 	"race": "-1",
 	"produces": [

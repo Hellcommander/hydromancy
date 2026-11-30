@@ -57,11 +57,38 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 8
+				"delay": 220,
+				"index": 36
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 220,
+				"index": 37
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 220,
+				"index": 38
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 220,
+				"index": 39
 			}
 		],
-		"random_frame_start": false
+		"random_frame_start": true
 	},
 	"health": 560,
 	"id": "arendeth_hydromancy_greater_water_elemental",

@@ -1,7 +1,7 @@
 {
 	"author": "Arendeth",
 	"id": "arendeth_hydromancy",
-	"description": "Hydromancy: Soak, Hydraulic Laceration, Waterfall detonating Bleed and Laceration as true damage, fog, and core-bound elementals.",
+	"description": "Hydromancy: Soak, Hydraulic Laceration, Waterfall detonating Bleed and Laceration as true damage, fog, and core-bound elementals.\n\nImplemented with the aid of AI tools.\n\nSound effects created with NOISE ALCHEMY - NOISEALCHEMY.COM",
 	"game_required": "0.10.0",
 	"icon": "icon.png",
 	"mods_required": [

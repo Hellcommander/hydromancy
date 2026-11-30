@@ -19,7 +19,7 @@
 	"random_target": true,
 	"repeat": 22,
 	"sound": {
-		"id": "",
+		"id": "arendeth_hydromancy_waterfall_blast",
 		"volume": 100
 	}
 }

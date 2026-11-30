@@ -57,11 +57,38 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 13
+				"delay": 220,
+				"index": 32
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 220,
+				"index": 33
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 220,
+				"index": 34
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 220,
+				"index": 35
 			}
 		],
-		"random_frame_start": false
+		"random_frame_start": true
 	},
 	"health": 240,
 	"id": "arendeth_hydromancy_water_elemental",

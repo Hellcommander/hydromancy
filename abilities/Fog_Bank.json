@@ -11,7 +11,7 @@
         "summon_count": 24,
 
         "hit_chance": -3,
-        "movement_speed": -0.02,
+        "movement_speed": 0.02,
 
         "on_enter_apply_stack": "arendeth_hydromancy_wet"
     },

@@ -19,7 +19,7 @@
 	"random_target": true,
 	"repeat": 42,
 	"sound": {
-		"id": "",
+		"id": "arendeth_hydromancy_deluge",
 		"volume": 100
 	}
 }

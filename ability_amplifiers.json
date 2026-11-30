@@ -11,14 +11,14 @@
 			},
 			{
 				"effect": "bleed_per_damage",
-				"value": 1
+				"value": 0.2
 			},
 			{
 				"effect": "damage_bonus_percent",
 				"value": -0.33
 			}
 		],
-		"description": "+1 stacker. +1 bleed per damage -33% less damage"
+		"description": "+1 stacker. +0.2 bleed per damage -33% less damage"
 	},
 	{
 		"id": "arendeth_hydromancy_dewfall_support",

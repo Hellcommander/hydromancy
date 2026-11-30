@@ -45,7 +45,7 @@
 				"name": "glyph32",
 				"tiles": [
 					16,
-					2
+					3
 				],
 				"file": "assets/glyphs.png"
 			},
@@ -56,6 +56,60 @@
 					1
 				],
 				"file": "assets/items.png"
+			}
+		]
+	},
+	"sounds": {
+		"combat": [
+			{
+				"id": "arendeth_hydromancy_brine_skin",
+				"name": "Brine Skin",
+				"file": "assets/sfx/brine_skin.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_deluge",
+				"name": "Deluge",
+				"file": "assets/sfx/deluge.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_fog_bank",
+				"name": "Fog Bank",
+				"file": "assets/sfx/fog_bank.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_geyser_burst",
+				"name": "Geyser Burst",
+				"file": "assets/sfx/geyser_burst.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_undertow",
+				"name": "Undertow",
+				"file": "assets/sfx/undertow.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_water_bolt",
+				"name": "Water Bolt",
+				"file": "assets/sfx/water_bolt.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_water_jet",
+				"name": "Water Jet",
+				"file": "assets/sfx/water_jet.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_water_splash",
+				"name": "Water Splash",
+				"file": "assets/sfx/water_splash.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_waterfall_blast",
+				"name": "Waterfall Blast",
+				"file": "assets/sfx/waterfall_blast.ogg"
+			},
+			{
+				"id": "arendeth_hydromancy_whirlpool_blast",
+				"name": "Whirlpool Blast",
+				"file": "assets/sfx/whirlpool_blast.ogg"
 			}
 		]
 	}
