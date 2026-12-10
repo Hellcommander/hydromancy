@@ -5,6 +5,7 @@
 		"height",
 		"minimap_pixel",
 		"name",
+		"on_enter",
 		"position_2d"
 	],
 	"description": "Thick cloud-like vapor hanging in the air and limits visibility.",
@@ -83,5 +84,13 @@
 		16,
 		14
 	],
-	"name": "Dense Fog"
+	"name": "Dense Fog",
+	"on_enter": {
+		"ability": [
+			"arendeth_hydromancy_fog_bank_soak"
+		],
+		"only_player_triggers": false,
+		"teleport": null,
+		"trigger_chance": 1.0
+	}
 }

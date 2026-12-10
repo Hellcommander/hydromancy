@@ -5,7 +5,7 @@
     "target": "self",
     "range": 0,
     "effects": {
-        "damage_reflect": 4,
+        "thorns": 4,
         "hit_chance": -2,
         "damage_reduce": 4
     },

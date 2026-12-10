@@ -2,6 +2,11 @@
 
 ## Unreleased (2026-11-14)
 
+### Fixed (2026-12-05, found by a scan of effect names against the 0.10.7 game; not yet tested in game)
+- Brine Skin's reflect now works: it uses the game's thorns (damage_reflect did nothing).
+- Fog Bank now really soaks creatures that walk into it with 1 Wet stack: it summons the mod's Dense Fog, which carries that on-enter effect (the old on_enter_apply_stack key did nothing).
+- (2026-12-06) Fluid Body's extender rule fired for every creature that took damage; it now only fires for you, from level 19, and stops when you turn Fluid Body off on the Skills screen. With the extender the interim on-attack roll is removed, so the two never both fire.
+
 ### Added
 - Custom sound effects for 10 abilities (Stable Audio, built from Noise Alchemy / Dark Fantasy Studio reference sounds; credit in the mod description). Mod combat sounds are new to Soulash 2, so please report any ability that plays no sound.
 - Rare site Drowned Font with a recruitable Hydrostatic Adept.

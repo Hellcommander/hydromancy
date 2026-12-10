@@ -1,0 +1,21 @@
+{
+	"id": "arendeth_hydromancy_fog_bank_soak",
+	"name": "Fog Bank Soak",
+	"description": "The damp fog of a Fog Bank soaks whoever walks into it with 1 Wet stack.",
+	"target": "actor",
+	"range": 1,
+	"effects": {
+		"stacker_count": 1
+	},
+	"effects_keys": {
+		"stacker": "arendeth_hydromancy_wet"
+	},
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"duration": 0.0,
+	"level": 0
+}

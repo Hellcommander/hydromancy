@@ -1,14 +1,41 @@
 {
   "spec": 1,
   "mod": "arendeth_hydromancy",
-  "requires": ["on_damaged"],
+  "requires": [
+    "holder_tag",
+    "on_damaged",
+    "passive_enabled",
+    "skill_level"
+  ],
   "triggers": [
     {
       "id": "fluid_body_deflect",
-      "on": { "damaged": true },
+      "on": {
+        "damaged": true
+      },
       "chance": 0.05,
-      "do": { "cast": { "spell": "arendeth_hydromancy_deflect_pulse" } },
-      "note": "Fluid Body's real rule: being hit has a 5% chance to cast Deflect Pulse. The engine has no on-damaged hook (trigger_ability_on_turn does not exist in the exe), so this is evaluator-owned and inert until the extender provides the event. passives.json carries an interim native on_attack_cast row; remove that row when on_damaged goes live so the two do not both fire."
+      "when": {
+        "all": [
+          {
+            "holder_tag": "Player"
+          },
+          {
+            "skill_level": {
+              "skill": "arendeth_hydromancy",
+              "min": 19
+            }
+          },
+          {
+            "passive_enabled": "arendeth_hydromancy_fluid_body"
+          }
+        ]
+      },
+      "do": {
+        "cast": {
+          "spell": "arendeth_hydromancy_deflect_pulse"
+        }
+      },
+      "note": "Fluid Body (milestone 19): being hit has a 5% chance to cast Deflect Pulse. Gated on the player, the milestone and the passive being on (Skills screen toggle). extender/variants/passives.json drops the plain mod's interim on_attack_cast row, so the two never both fire."
     }
   ]
 }
