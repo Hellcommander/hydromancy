@@ -26,11 +26,11 @@
 			"88",
 			"89"
 		],
-		"knockback_magic": 1
+		"knockback_magic": 1,
+		"stacker_count": 1
 	},
 	"effects_keys": {
-		"stacker": "arendeth_hydromancy_wet",
-		"stacker_count": 1
+		"stacker": "arendeth_hydromancy_wet"
 	},
 	"id": "arendeth_hydromancy_whirlpool_blast",
 	"image": 12,

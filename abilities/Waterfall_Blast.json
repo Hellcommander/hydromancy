@@ -21,11 +21,11 @@
 		"knockback": 2,
 		"knockback_damage_percent": 5.0,
 		"magic_power_damage": 1.100000023841858,
-		"stun": 1.0
+		"stun": 1.0,
+		"stacker_count": 5
 	},
 	"effects_keys": {
-		"stacker": "arendeth_hydromancy_wet",
-		"stacker_count": 5
+		"stacker": "arendeth_hydromancy_wet"
 	},
 	"id": "arendeth_hydromancy_waterfall_blast",
 	"image": 13,

@@ -1,0 +1,10 @@
+{
+	"abilities": {
+		"arendeth_hydromancy_waterfall_blast": {
+			"consume_tick_damage": {
+				"secondary_value": "damage",
+				"third_value": 1.0
+			}
+		}
+	}
+}
