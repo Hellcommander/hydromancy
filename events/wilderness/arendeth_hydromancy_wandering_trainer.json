@@ -1,0 +1,98 @@
+{
+    "id": "arendeth_hydromancy_wandering_trainer",
+    "name": "Lessons by the Water",
+    "category": "wilderness",
+    "flavor": "A traveling Hydrostatic Adept is offering Hydromancy instruction in this region. A Waterside Supplier has brought gear and supplies for students.",
+    "icon": 0,
+    "small_icon": 0,
+    "rarity": "uncommon",
+    "trigger": {
+        "base_probability": 0.04
+    },
+    "duration": {
+        "type": "temporary",
+        "days": [
+            15,
+            30
+        ]
+    },
+    "max_per_region": 1,
+    "restrict_biomes": [
+        "swamp",
+        "grasslands"
+    ],
+    "effects": [
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_hydromancy_event_trainer",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": []
+        },
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_hydromancy_event_merchant",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": [],
+            "trade_list": [
+                {
+                    "id": "347",
+                    "amount": 2
+                },
+                {
+                    "id": "803",
+                    "amount": 2
+                },
+                {
+                    "id": "346",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_hydromancy_training_primer",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_hydromancy_practice_kit",
+                    "amount": 2
+                },
+                {
+                    "id": "2004",
+                    "amount": 3
+                },
+                {
+                    "id": "832",
+                    "amount": 2
+                },
+                {
+                    "id": "120",
+                    "amount": 1
+                },
+                {
+                    "id": "193",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_hydromancy_water_scroll_basic",
+                    "amount": 2
+                },
+                {
+                    "id": "arendeth_hydromancy_crystallized_water",
+                    "amount": 2
+                },
+                {
+                    "id": "arendeth_hydromancy_water_core",
+                    "amount": 1
+                }
+            ]
+        }
+    ],
+    "history_events": {
+        "begin": "A traveling Hydrostatic Adept has arrived to teach currents and water magic.",
+        "end": "The traveling Hydrostatic Adept has moved on The traveling merchant has also moved on."
+    }
+}
