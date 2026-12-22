@@ -6,7 +6,7 @@
 		"health": 2,
 		"stamina": 16
 	},
-	"description": "A catastrophic flood. Deals ::damage ::damage_type, knocks foes back, applies ::stacker_count Soak stacks (heavy drench lasting the full Soak duration), and wrings off dripping Wet.",
+	"description": "A catastrophic flood. Deals ::damage ::damage_type, knocks foes back and applies ::stacker_count Soak stacks (heavy drench lasting the full Soak duration).\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied.",
 	"duration": 0.0,
 	"effects": {
 		"aoe_range": 4,
@@ -18,11 +18,7 @@
 		"knockback": 3,
 		"magic_power_damage": 1.29,
 		"stacker_count": 5,
-		"aoe_shape": 1,
-		"neutralize": [
-			"88",
-			"89"
-		]
+		"aoe_shape": 1
 	},
 	"id": "arendeth_hydromancy_deluge",
 	"image": 1,

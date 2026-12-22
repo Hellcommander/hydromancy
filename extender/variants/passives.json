@@ -81,7 +81,7 @@
 				"secondary_value": "physical"
 			}
 		],
-		"description": "Your physical damage applies a stack of Soak."
+		"description": "Your physical damage applies a stack of Soak.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied."
 	},
 	{
 		"id": "arendeth_hydromancy_ebb_and_flow",
@@ -97,7 +97,7 @@
 				"value": 4
 			}
 		],
-		"description": "Consuming Soak stacks restores 1 stamina each. +4 health regeneration."
+		"description": "Consuming Soak stacks restores 1 stamina each. +4 health regeneration.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied."
 	},
 	{
 		"id": "arendeth_hydromancy_tide_pact",

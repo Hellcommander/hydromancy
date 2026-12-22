@@ -1,0 +1,65 @@
+{
+	"components": [
+		"craftable",
+		"glyph",
+		"item",
+		"minimap_pixel",
+		"name",
+		"position_2d",
+		"stackable",
+		"usable",
+		"value",
+		"weight"
+	],
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 2
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 2,
+		"type": 17
+	},
+	"minimap_pixel": [
+		179,
+		178,
+		176
+	],
+	"weight": 0.2,
+	"id": "arendeth_hydromancy_training_primer",
+	"name": "Hydromancy Primer",
+	"value": 20,
+	"craftable": {
+		"backgrounds": [],
+		"biomes": [],
+		"magic_slots": 0,
+		"resources": [
+			{
+				"id": "2004",
+				"amount": 1
+			},
+			{
+				"id": "832",
+				"amount": 1
+			}
+		],
+		"time": 5,
+		"tools": [],
+		"cooldown": 432000
+	},
+	"usable": {
+		"ability": "",
+		"recipe": "",
+		"skill_p": "arendeth_hydromancy"
+	},
+	"description": "Study this primer to raise your Hydromancy skill potential. Craft it at Adventuring 1, before you need a trainer."
+}

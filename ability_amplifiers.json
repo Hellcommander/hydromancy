@@ -192,7 +192,7 @@
 			}
 		],
 		"image": 13,
-		"description": "Spend Soak: stun 0.05 turn per Soak stack, then consume those stacks."
+		"description": "Spend Soak: stun 0.05 turn per Soak stack, then consume those stacks.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied."
 	},
 	{
 		"id": "arendeth_hydromancy_maelstrom_socket",

@@ -1,0 +1,74 @@
+{
+	"special": [
+		{
+			"algorithm": {
+				"id": "simple_spawn",
+				"parameters": {
+					"carvables": [
+						"2018",
+						"242",
+						"8"
+					],
+					"clear_threshold": 11,
+					"pre_fill_percent": 0.53,
+					"size": 4,
+					"smooth_iterations": 3,
+					"starting_z_level": 0,
+					"z_levels": -1
+				}
+			},
+			"biomes": [
+				"swamp",
+				"tropical_rainforest"
+			],
+			"difficulty": 3,
+			"id": "arendeth_hydromancy_drowned_font",
+			"image": 107,
+			"name": "Drowned Font",
+			"scenarios": [
+				{
+					"building_maps": [
+						{
+							"count": [
+								1,
+								1
+							],
+							"ids": [
+								"Sunken_Palace_Entrance"
+							],
+							"mode": "one_of",
+							"placement": "carve"
+						}
+					],
+					"internal_name": "Drowned Font: a Hydrostatic Adept bargaining with the nagas over a flooded spring",
+					"rewards": [],
+					"spawns": [
+						{
+							"amount": [
+								1,
+								2
+							],
+							"chance": 1.0,
+							"entities": [
+								"240"
+							],
+							"placement": "random_spread",
+							"objective": true
+						},
+						{
+							"amount": [
+								1,
+								1
+							],
+							"chance": 1.0,
+							"entities": [
+								"arendeth_hydromancy_Hydrostatic_Adept"
+							]
+						}
+					],
+					"z_level": 0
+				}
+			]
+		}
+	]
+}

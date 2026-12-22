@@ -24,7 +24,6 @@
 			"difficulty": 3,
 			"id": "arendeth_hydromancy_drowned_font",
 			"image": 107,
-			"event_only": true,
 			"name": "Drowned Font",
 			"scenarios": [
 				{
@@ -53,14 +52,15 @@
 							"entities": [
 								"240"
 							],
-							"placement": "random_spread"
+							"placement": "random_spread",
+							"objective": true
 						},
 						{
 							"amount": [
 								1,
 								1
 							],
-							"chance": 0.5,
+							"chance": 1.0,
 							"entities": [
 								"arendeth_hydromancy_Hydrostatic_Adept"
 							]

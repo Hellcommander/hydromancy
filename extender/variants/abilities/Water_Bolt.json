@@ -6,7 +6,7 @@
     "health": 0,
     "stamina": 4
   },
-  "description": "A compressed orb of water. Impacts the first target in a line, knocking them back and splashing nearby foes. Applies Wet. Knockback collision damage scales with Magic Power.",
+  "description": "A compressed orb of water. Impacts the first target in a line, knocking them back and splashing nearby foes. Applies Wet. Knockback collision damage scales with Magic Power.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied.",
   "duration": 0.0,
   "effects": {
     "aoe_break": 0,

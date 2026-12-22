@@ -1,0 +1,148 @@
+[
+	{
+		"id": "arendeth_hydromancy_hydraulic_pressure",
+		"name": "Hydraulic Pressure",
+		"image": 3,
+		"effects": [
+			{
+				"effect": "magic_power_damage",
+				"value": 0.1
+			},
+			{
+				"effect": "damage_type_bonus",
+				"damage_type": "water",
+				"value": 0.05
+			}
+		],
+		"description": "Increases water-based damage as pressure builds through Hydromancy."
+	},
+	{
+		"id": "arendeth_hydromancy_mistform",
+		"name": "Mistform",
+		"image": 6,
+		"effects": [
+			{
+				"effect": "on_attack_cast",
+				"value": "arendeth_hydromancy_fog_bank",
+				"secondary_value": 0.15,
+				"tags": [
+					"!fog_field"
+				]
+			}
+		],
+		"description": "15% chance on attack to cast Fog Bank (not while already inside fog)."
+	},
+	{
+		"id": "arendeth_hydromancy_deep_saturation",
+		"name": "Deep Saturation",
+		"image": 7,
+		"effects": [
+			{
+				"effect": "increase_effect_value",
+				"value": "arendeth_hydromancy_wet",
+				"secondary_value": 0.05
+			}
+		],
+		"description": "Soak effects are 5% stronger."
+	},
+	{
+		"id": "arendeth_hydromancy_fluid_body",
+		"name": "Fluid Body",
+		"image": 0,
+		"effects": [],
+		"description": "Being hit has a 5% chance to cast Deflect Pulse."
+	},
+	{
+		"id": "arendeth_hydromancy_pressurized_core",
+		"name": "Pressurized Core",
+		"image": 1,
+		"effects": [
+			{
+				"effect": "increase_effect_value",
+				"value": "bleed",
+				"secondary_value": 0.2
+			},
+			{
+				"effect": "bonus_damage",
+				"value": 3,
+				"secondary_value": "physical"
+			}
+		],
+		"description": "Bleed effects are 20% stronger. +3 physical damage."
+	},
+	{
+		"id": "arendeth_hydromancy_soaked_ground",
+		"name": "Soaked Ground",
+		"image": 2,
+		"effects": [
+			{
+				"effect": "on_damage_type_stack",
+				"value": "arendeth_hydromancy_wet",
+				"secondary_value": "physical"
+			}
+		],
+		"description": "Your physical damage applies a stack of Soak.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied."
+	},
+	{
+		"id": "arendeth_hydromancy_ebb_and_flow",
+		"name": "Ebb and Flow",
+		"image": 8,
+		"effects": [
+			{
+				"effect": "stamina_on_stack_consume",
+				"value": "arendeth_hydromancy_wet"
+			},
+			{
+				"effect": "regeneration",
+				"value": 4
+			}
+		],
+		"description": "Consuming Soak stacks restores 1 stamina each. +4 health regeneration.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied."
+	},
+	{
+		"id": "arendeth_hydromancy_tide_pact",
+		"name": "Tide Pact",
+		"image": 4,
+		"effects": [
+			{
+				"effect": "on_attack_cast",
+				"value": "arendeth_hydromancy_water_bolt",
+				"secondary_value": 1.0
+			}
+		],
+		"description": "Your attacks cast Water Bolt."
+	},
+	{
+		"id": "arendeth_hydromancy_mastery",
+		"name": "Hydromancy Mastery",
+		"image": 5,
+		"effects": [
+			{
+				"effect": "statistic_percent",
+				"value": "strength",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "dexterity",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "endurance",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "intelligence",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "willpower",
+				"secondary_value": 0.1
+			}
+		],
+		"description": "+10% to all attributes. Stacks with other combat-branch masteries."
+	}
+]

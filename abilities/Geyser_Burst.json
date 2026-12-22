@@ -1,7 +1,7 @@
 {
 	"id": "arendeth_hydromancy_geyser_burst",
 	"name": "Geyser Burst",
-	"description": "Close-range erupt. Deals ::damage ::damage_type, knocks enemies back ::knockback tiles, applies ::stacker_count Soak, inflicts 1 bleed stack per 5 damage, and cracks physical armor so later jets and bolts land.",
+	"description": "Close-range erupt. Deals ::damage ::damage_type, knocks enemies back ::knockback tiles, applies ::stacker_count Soak, inflicts 1 bleed stack per 5 damage, and cracks physical armor so later jets and bolts land.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied.",
 	"target": "aoe_tile",
 	"range": 6,
 	"effects": {
@@ -19,11 +19,7 @@
 		"resistance": -5,
 		"secondary_value": "physical",
 		"stacker_count": 2,
-		"stun": 0.5,
-		"neutralize": [
-			"88",
-			"89"
-		]
+		"stun": 0.5
 	},
 	"effects_keys": {
 		"stacker": "arendeth_hydromancy_wet"

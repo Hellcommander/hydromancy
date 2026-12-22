@@ -1,0 +1,31 @@
+[
+	{
+		"id": "arendeth_hydromancy_wet",
+		"name": "Soak",
+		"image": 0,
+		"effects": [
+			{
+				"effect": "movement_speed",
+				"value": 0.03
+			},
+			{
+				"effect": "hit_chance",
+				"value": -1
+			},
+			{
+				"effect": "resistance",
+				"value": -2,
+				"secondary_value": "electricity"
+			},
+			{
+				"effect": "resistance",
+				"value": -1,
+				"secondary_value": "frost"
+			}
+		],
+		"max_stacks": 12,
+		"apply_caster": false,
+		"duration": 6,
+		"description": "Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied."
+	}
+]

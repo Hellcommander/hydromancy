@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 10
 	},
-	"description": "Spin a control vortex. Pulls foes inward and deals light ::damage ::damage_type from collisions. Groups wounded targets for Waterfall Blast. Not a second nuke.",
+	"description": "Spin a control vortex. Pulls foes inward, deals light ::damage ::damage_type from collisions, and applies ::stacker_count Soak. Groups wounded targets for Waterfall Blast.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied.",
 	"duration": 0.0,
 	"effects": {
 		"aoe_break": 0,
@@ -22,10 +22,6 @@
 		"magic_power_damage": 0.6,
 		"hit_chance": -1,
 		"pull_target": 1,
-		"neutralize": [
-			"88",
-			"89"
-		],
 		"stacker_count": 1
 	},
 	"effects_keys": {

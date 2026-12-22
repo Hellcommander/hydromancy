@@ -1,7 +1,7 @@
 {
 	"id": "arendeth_hydromancy_fog_bank_soak",
 	"name": "Fog Bank Soak",
-	"description": "The damp fog of a Fog Bank soaks whoever walks into it with 1 Wet stack.",
+	"description": "The damp fog of a Fog Bank soaks whoever walks into it with 1 Wet stack.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied.",
 	"target": "actor",
 	"range": 1,
 	"effects": {

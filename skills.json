@@ -3,7 +3,7 @@
 		"id": "arendeth_hydromancy",
 		"name": "Hydromancy",
 		"image": 0,
-		"description": "Hydromancy: Soak, Hydraulic Laceration (magic-scaled cuts), and Waterfall Blast that consumes Bleed and Laceration as true damage.\n\nTrain at a Hydromantic Collegium or by using abilities.\n\nEvery level from 11 onward grants +1 statistic.\n\nLevel 30 grants Hydromancy Mastery (+10% all attributes).",
+		"description": "Hydromancy: Soak, Hydraulic Laceration (magic-scaled cuts), and Waterfall Blast that consumes Bleed and Laceration as true damage.\n\nTrain at a Hydromantic Collegium or by using abilities.\n\nEvery level from 11 onward grants +1 statistic.\n\nLevel 30 grants Hydromancy Mastery (+10% all attributes).\n\nCraft Hydromancy Primer at Adventuring 1 to raise your potential. Craft Hydromancy Practice Kit at Adventuring 2 to perform a skill drill.",
 		"combat_skill": true,
 		"exp_sources": [
 			{

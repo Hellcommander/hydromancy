@@ -1,0 +1,41 @@
+{
+	"animation": "arendeth_hydromancy_deluge_fx",
+	"cast_time": 0.75,
+	"cooldown": 30,
+	"cost": {
+		"health": 2,
+		"stamina": 16
+	},
+	"description": "A catastrophic flood. Deals ::damage ::damage_type, knocks foes back and applies ::stacker_count Soak stacks (heavy drench lasting the full Soak duration). Knockback collision damage scales with Magic Power. Applying Soak clears vanilla Wet from that target.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied.",
+	"duration": 0.0,
+	"effects": {
+		"aoe_range": 4,
+		"damage": [
+			41,
+			67
+		],
+		"damage_type": "physical",
+		"knockback": 3,
+		"magic_power_damage": 1.29,
+		"stacker_count": 5,
+		"aoe_shape": 1,
+		"knockback_magic": 1,
+		"clear_timed_on_stacker": [
+			"88",
+			"89"
+		]
+	},
+	"id": "arendeth_hydromancy_deluge",
+	"image": 1,
+	"name": "Deluge",
+	"range": 8,
+	"skill": "arendeth_hydromancy",
+	"slots": {
+		"offensive": 2,
+		"utility": 2
+	},
+	"target": "aoe_tile",
+	"effects_keys": {
+		"stacker": "arendeth_hydromancy_wet"
+	}
+}

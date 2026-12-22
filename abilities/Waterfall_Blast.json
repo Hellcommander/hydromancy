@@ -6,7 +6,7 @@
 		"health": 1,
 		"stamina": 10
 	},
-	"description": "A crushing column. Consumes Bleed on everyone hit and detonates them as ::damage_type damage. Costs a sliver of health. Applies 5 stacks of soaking wet.",
+	"description": "A crushing column. Consumes Bleed on everyone hit and detonates them as ::damage_type damage. Costs a sliver of health. Applies 5 stacks of soaking wet.\n\nSoak - Each stack gives 0.03 turns longer per move, -1 hit chance, -2 electricity resistance, and -1 frost resistance. Stacks up to 12. Lasts 6 turns and refreshes when reapplied.",
 	"duration": 1.0,
 	"effects": {
 		"aoe_break": 0,
